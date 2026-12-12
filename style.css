@@ -1,0 +1,114 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #0c1220;
+  color: #eef3fb;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: radial-gradient(ellipse at top, #243958, transparent 65%);
+}
+
+main {
+  box-sizing: border-box;
+  width: min(100%, 28rem);
+  padding: clamp(1.25rem, 5vw, 2rem);
+  background: #141e2f;
+  border: 1px solid #34455f;
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 60px #05091280;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.4rem, 5vw, 1.85rem);
+  letter-spacing: -0.035em;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+label {
+  width: 100%;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+input, button {
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border-radius: 0.55rem;
+}
+
+input {
+  flex: 1 1 9rem;
+  min-width: 0;
+  border: 1px solid #4a5e7b;
+  background: #0c1423;
+  color: inherit;
+}
+
+button {
+  flex: 1 0 auto;
+  border: 1px solid transparent;
+  background: #80e6bd;
+  color: #102a23;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) { background: #a3f5d4; }
+button:disabled { opacity: 0.65; cursor: wait; }
+:focus-visible { outline: 2px solid #a8c9ff; outline-offset: 3px; }
+
+#status {
+  margin: 1.15rem 0 0;
+  min-height: 1.5em;
+  color: #bdd0e7;
+  overflow-wrap: anywhere;
+}
+
+a { color: #a1f4d1; }
+
+header { margin-bottom: 1.5rem; }
+header h1 { margin-bottom: 0.35rem; }
+header p { margin: 0; color: #aabbd2; font-size: 0.925rem; }
+
+.profile {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  border: 1px solid #34455f;
+  border-radius: 0.75rem;
+  background: #0c1423;
+}
+
+.profile img { border-radius: 50%; background: #25354d; }
+.identity a { font-weight: 650; text-decoration: none; }
+.identity a:hover { text-decoration: underline; }
+.profile small { display: block; color: #aabbd2; font-size: 0.75rem; }
+.repo-count { text-align: right; }
+.repo-count strong { font-size: 1.2rem; color: #eef3fb; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 360px) {
+  .profile { grid-template-columns: auto minmax(0, 1fr); }
+  .repo-count { grid-column: 2; text-align: left; }
+}
+
+.highlights { color: #bdd0e7; font-size: 0.85rem; margin: 0.85rem 0; }
+.projects h2 { font-size: 1rem; margin: 1.25rem 0 0.4rem; color: #eef3fb; }
+.projects ul { list-style: none; padding: 0; margin: 0; }
+.projects li { border-top: 1px solid #34455f; padding: 0.6rem 0; }
+.projects a { font-weight: 650; }
+.projects small, .projects p { display: block; font-size: 0.82rem; margin: 0.2rem 0 0; }
