@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Profile Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>GitHub Profile Analyzer</h1><p>Look up any public GitHub profile.</p></header>
+    <form id="search">
+      <label for="username">GitHub username</label>
+      <input id="username" value="octocat" autocapitalize="none" spellcheck="false" required>
+      <button>Analyze</button>
+    </form>
+    <p id="status" role="status">Loading the search form…</p>
+  </main>
+</body>
+</html>
