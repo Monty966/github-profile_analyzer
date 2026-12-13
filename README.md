@@ -1,7 +1,27 @@
-# github-profile_analyzer
-Look up any public GitHub profile to see its join year. Followers, following, and most starred original repositories.
+# GitHub Profile Analyzer
 
+Look up any public GitHub username to see when the account joined, its follower and following counts, and which original repositories have the most stars.
 
-[open the link and type the Username and click **Analyze** ](https://Monty966.github.io/github-profile_analyzer/)
+[Open the analyzer on GitHub Pages](https://monty966.github.io/github-profile_analyzer/)
 
-this is my first tool im just testing and learning 
+## How to use it
+
+1. Enter a public GitHub username.
+2. Select **Analyze**.
+3. View the account summary and open any of the top three repositories directly on GitHub.
+
+## What it shows
+
+| Result | Details |
+| --- | --- |
+| Account overview | Avatar, name, handle, join year, follower and following counts, and number of public repositories |
+| Top repositories | Up to three original public repositories, ranked by stars, with language and description when available |
+| Total stars | Sum of stars across the account's original public repositories |
+
+The analyzer runs in the browser and uses the public GitHub REST API. It handles missing profiles, API rate limits, and network errors in the interface.
+
+## Built with
+
+HTML, CSS, JavaScript, and the GitHub REST API.
+
+This was my first web tool. I built it to practice using a public API and turning the response into an interface people can use.
